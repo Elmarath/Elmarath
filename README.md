@@ -101,7 +101,7 @@ Global variables that every connected player can read and edit at runtime, built
 
 ![Streak Stats](https://streak-stats.demolab.com?user=Elmarath&theme=tokyonight&hide_border=true)
 
-![GitHub Stats](https://awesome-github-stats.azurewebsites.net/user-stats/Elmarath?cardType=level&theme=tokyonight)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Elmarath&theme=tokyonight)
 
 ![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Elmarath&theme=tokyonight&card_height=200)
 
