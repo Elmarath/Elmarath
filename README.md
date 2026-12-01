@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="180"/>
+<img src="https://media.giphy.com/media/bk7fpBzvx3SNgUfecy/giphy.gif" width="180"/>
 
 # 👋 Hey, I’m **Denizhan**
 ### Gameplay programmer building Unreal Engine plugins & tools
