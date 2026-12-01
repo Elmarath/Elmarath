@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="assets/my-cabbages.gif" width="245"/>
+<img src="https://media.giphy.com/media/B0RpJA56mDTMFvOkIw/giphy.gif" width="210"/>
 
 # 👋 Hey, I’m **Denizhan**
 ### Gameplay programmer building Unreal Engine plugins & tools
