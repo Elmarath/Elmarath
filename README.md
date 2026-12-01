@@ -11,6 +11,9 @@
 
 <!-- BADGES -->
 <p>
+  <a href="https://www.linkedin.com/in/denizhan-toprak-006073193">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge"/>
+  </a>
   <a href="https://elmarathstudio.netlify.app/">
     <img src="https://img.shields.io/badge/Elmarath_Studio-1E90FF?style=for-the-badge&logo=firefox&logoColor=white"/>
   </a>
@@ -102,17 +105,4 @@ Global variables that every connected player can read and edit at runtime, built
 
 ![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Elmarath&theme=tokyonight&card_height=200)
 
-</div>
-
----
-
-## 🏆 GitHub Trophies
-<div align="center">
-  <a href="https://github.com/Elmarath">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.devomb.com/?username=Elmarath&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=monokai">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-trophies.devomb.com/?username=Elmarath&no-bg=true&row=2&column=6&margin-w=20&margin-h=20">
-      <img alt="GitHub Trophies" src="https://github-trophies.devomb.com/?username=Elmarath&no-bg=true&no-frame=true&row=2&column=6&margin-w=20&margin-h=20">
-    </picture>
-  </a>
 </div>
